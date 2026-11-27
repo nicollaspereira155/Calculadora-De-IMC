@@ -85,7 +85,7 @@ header {
         display: flex;
         justify-content: space-between;
         min-height: 90px;
-        padding: 0 5%;
+        padding: 0 4%;
         position: fixed;
         top: 0;
         left: 0;
@@ -109,18 +109,19 @@ header {
                 height: 50px;
             }
 
-            span {
-                font-size: 30px;
+            a {
+                font-size: 25px;
                 transition: 0.3s ease-in-out;
             }
         }
 
-        .logo span:hover {
+        .logo a:hover {
             cursor: pointer;
             transform: translateY(-3px);
         }
 
         ul {
+            padding-left: 60px;
             display: flex;
             gap: 60px;
             margin-block: 30px;
@@ -165,7 +166,7 @@ header {
 }
 
 .container {
-    min-height: 120vh;
+    min-height: 140vh;
     margin: 0 auto;
     padding: 60px 20px;
     background-image: url('../img/fita-metrica-fundo.png');
@@ -254,6 +255,7 @@ header {
 
     img {
         border-radius: 10px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
     }
 }
 
@@ -332,8 +334,15 @@ header {
     box-shadow: 0 0 0 3px rgba(113, 136, 121, 0.15);
 }
 
+.campo span {
+    font-size: 20px;
+    color: var(--imc-vermelho);
+}
+
 #calculadora-form .button {
     margin-top: 8px;
+    display: flex;
+    justify-content: center;
 }
 
 #calculadora-form button {
@@ -356,6 +365,10 @@ header {
 
 #resultado {
     margin-top: 25px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 10px;
+    height: 160px;
+    margin-bottom: 20px;
 }
 
 .resultado-conteudo {
@@ -381,7 +394,6 @@ header {
 
 #classificacoes {
     padding: 100px 8%;
-    text-align: center;
 }
 
 #classificacoes .titulo-secao {
@@ -401,7 +413,8 @@ header {
     padding: 40px;
     border: 1px solid var(--cor-borda);
     border-radius: 20px;
-    box-shadow: 0 10px 35px rgba(52, 75, 64, 0.08);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
 }
 
 .classificacao {
@@ -434,4 +447,25 @@ header {
 
 .vermelho {
     color: var(--imc-vermelho);
+}
+
+/* Footer */
+
+footer {
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    margin-top: 280%;
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo);
+}
+
+footer hr {
+    transform: rotateY('90deg');
+}
+
+footer sobre-nos {
+    width: 50px;
 }
