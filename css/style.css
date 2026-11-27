@@ -359,13 +359,18 @@ header {
     transition: 0.3s ease;
 }
 
+#calculadora-form a {
+    width: 100%;
+    margin-top: -30px;
+}
+
 #calculadora-form button:hover {
     transform: translateY(-3px);
 }
 
 #resultado {
     margin-top: 25px;
-    border: 2px solid var(--cor-primaria);
+    border: 2px solid var(--cor-terciaria);
     border-radius: 10px;
     height: 160px;
     margin-bottom: 20px;
@@ -460,12 +465,28 @@ footer {
     margin-top: 280%;
     background-color: var(--cor-primaria);
     color: var(--cor-fundo);
+    font-size: 14px;
+}
+
+footer h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 footer hr {
-    transform: rotateY('90deg');
+    transform: rotate(90deg);
+    height: 1px;
+    width: 150px;
 }
 
-footer sobre-nos {
-    width: 50px;
+footer .partes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+}
+
+footer .parte {
+    width: 30%
 }
