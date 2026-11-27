@@ -8,19 +8,20 @@ const altura = document.querySelector("#altura");
 formulario.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const pesoDigitado = Number(peso.value);
-    const alturaDigitado = Number(altura.value);
+    const pesoDigitado = peso.value.replace(",", ".");
+    const alturaDigitada = altura.value.replace(",", ".");
     const mensagemErroPeso = document.querySelector(".mensagem-erro-peso");
     const mensagemErroAltura = document.querySelector(".mensagem-erro-altura");
 
     if (pesoDigitado == 0) {
         mensagemErroPeso.textContent = "Este campo está em branco ou inválido.";
-    } else if (alturaDigitado == 0) {
+    } else if (alturaDigitada == 0) {
         mensagemErroPeso.textContent = "";
         mensagemErroAltura.textContent = "Este campo está em branco ou inválido.";
     } else {
+        mensagemErroAltura.textContent = "";
 
-        const imc = peso / (alturaDigitado * alturaDigitado);
+        const imc = pesoDigitado / (alturaDigitada * alturaDigitada);
         
         let classificacao = "";
         
@@ -40,9 +41,9 @@ formulario.addEventListener("submit", (event) => {
         
         resultado.innerHTML = `
         <div class="resultado-conteudo">
-        <span>O seu IMC é:</span>
-        <h2>${imc.toFixed(2).replace(".", ",")}</h2>
-        <h3>${classificacao}</h3>
+            <span>O seu IMC é:</span>
+            <h2>${imc.toFixed(2).replace(".", ",")}</h2>
+            <h3>${classificacao}</h3>
         </div>
         `;
     }
